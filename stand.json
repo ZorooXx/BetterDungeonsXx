@@ -32,10 +32,10 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "464cd802d6cd963beba747eb6f5a4b14057d2f9618f7c4659304d147dcb1bc31",
-   "bytes": 105437,
+   "sha256": "2083be99abfcff1d1a0d560b80b9fa569643c1e6b947904614a79948e5c14fea",
+   "bytes": 105594,
    "datenStand": "26.12.2026",
-   "gebaut": "2026-12-26T17:56:27.507Z"
+   "gebaut": "2026-12-26T21:04:00.631Z"
   },
   {
    "id": "faehigkeitsschaden",
