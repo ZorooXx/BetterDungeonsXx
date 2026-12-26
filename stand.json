@@ -41,10 +41,10 @@
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "b7315db5964e443f18c28a50034a435f896714ed7798131caf246039330c4e64",
-   "bytes": 110924,
+   "sha256": "d31f728df6495100b314f12540864daaa7513e2a42edc5c9618245a4f84fa374",
+   "bytes": 110386,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-26T17:56:31.125Z"
+   "gebaut": "2026-12-26T19:01:32.316Z"
   }
  ]
 }
