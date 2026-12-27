@@ -14,19 +14,19 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "c1e4b62d62de147b49b071f00b05aac679115e0e42ecced910d822c6ccccc57a",
-   "bytes": 3144637,
+   "sha256": "0eae48220ca4640975d7e8d9d95af538159ab4de87381d65992b980455bab465",
+   "bytes": 3144734,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-27T01:50:38.071Z"
+   "gebaut": "2026-12-27T03:04:02.986Z"
   },
   {
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "3a26a3a053db4d48e276d1e7d02048aa3c13353bd53c028bd83262ba426d782b",
-   "bytes": 1619116,
+   "sha256": "010afc358379dc455790ea60b8452cf1e31fb357fa102d204b565aff22bb4c74",
+   "bytes": 1752875,
    "datenStand": "23.11.2026",
-   "gebaut": "2026-12-27T01:50:39.690Z"
+   "gebaut": "2026-12-27T03:04:04.288Z"
   },
   {
    "id": "elemente",
