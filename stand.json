@@ -14,10 +14,10 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "0eae48220ca4640975d7e8d9d95af538159ab4de87381d65992b980455bab465",
-   "bytes": 3144734,
+   "sha256": "8bcae31d2a108f4f095b7ca668c87ad9df5f5999fb7cd094ff95b7588424a24a",
+   "bytes": 3144724,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-27T03:04:02.986Z"
+   "gebaut": "2026-12-27T17:49:01.973Z"
   },
   {
    "id": "gegner-f1",
@@ -32,19 +32,19 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "6ceca843e23e56776ec700604b4ac3893aef3c0b9afef4da6e3c7074a9a7eec5",
+   "sha256": "7c957c7a817d23b4c71730c873c8240cdd45234bd42d8cb1c2957fc0b5b6274c",
    "bytes": 160708,
    "datenStand": "26.12.2026",
-   "gebaut": "2026-12-27T02:19:55.926Z"
+   "gebaut": "2026-12-27T17:49:08.964Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "1984dc2dd47a78be0c871ee4d87b77f16b0bd59cf74830014bc2225631ded864",
+   "sha256": "a27eaf1e9c9e6fea9d5eb8e67fa557490065894360626bf90b7ad3e5affcb9fe",
    "bytes": 165494,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-27T02:19:59.771Z"
+   "gebaut": "2026-12-27T17:49:12.729Z"
   }
  ]
 }
