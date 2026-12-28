@@ -237,7 +237,8 @@ footer{color:var(--mu);font-size:13.5px;border-top:1px solid var(--ln);margin:56
 
   var bild = function (i) { var b = B[I[i].b]; return b.b || b.t; };
   var img = function (i, a) { return '<img class="px" src="' + bild(i) + '" alt="' + (a || '') + '">' + (I[i].gl ? '<span class="glanz" style="-webkit-mask-image:url(' + bild(i) + ');mask-image:url(' + bild(i) + ')"></span>' : ''); };
-  var voller = function (x) { return x.n + (x.fu ? ' (' + x.fu + ')' : ''); };
+
+  var voller = function (x) { if (x.vo) return x.vo; var g = x.fu ? [] : I.filter(function (y) { return y !== x && y.n === x.n && !y.fu; }), z = !g.length ? x.fu : g.some(function (y) { return y.t === x.t; }) ? x.c.join(', ') : D.tiers[x.t]; return x.vo = x.n + (z ? ' (' + z + ')' : ''); };
   var slot = function (i, n, gr) { return '<a class="slot' + (gr ? ' gr' : '') + '" href="#item/' + I[i].k + '" data-i="' + i + '" aria-label="' + esc((n > 1 ? n + ' × ' : '') + voller(I[i])) + '">' + img(i) + (n > 1 ? '<span class="zl">' + n + '</span>' : '') + '</a>'; };
   var nm = function (i, kl) { return '<a class="' + (kl || 'nm') + ' r' + I[i].t + '" href="#item/' + I[i].k + '" data-i="' + i + '">' + esc(voller(I[i])) + '</a>'; };
   var chip = function (i) { return '<a class="chip r' + I[i].t + '" href="#item/' + I[i].k + '" data-i="' + i + '"><img class="px" src="' + bild(i) + '" alt="">' + esc(voller(I[i])) + '</a>'; };
