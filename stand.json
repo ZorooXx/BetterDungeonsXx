@@ -5,55 +5,61 @@
    "id": "buendel",
    "titel": "Floor II · Bündelsystem",
    "pfad": "buendel/",
-   "sha256": "d215faa83e3bfd8878ba9f05df96725e420af3e00e1c8aecf563d309f81c98c6",
-   "bytes": 585411,
+   "sha256": "941ad43864ea5d5a3ecfbc981c2db25a1dd85ddce486de662393cd36c2d20b92",
+   "inhalt": "03ed88bf4b5fab4d44e6eeba195a868b83eb0f17f80d064b434596cb9aa2d759",
+   "bytes": 628495,
    "datenStand": "17.11.2026",
-   "gebaut": "2026-11-17T22:24:11.402Z"
+   "gebaut": "2026-12-28T23:18:52.079Z"
   },
   {
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "10e7360663fca7c6f5e707f0adc90d3ecd079f4b4fd5243e0ea36656f57bac4d",
-   "bytes": 3144503,
+   "sha256": "63460a3920c80ce06fd17f1d8f0583e931cb000da53b58a93944a8b4dc7f922b",
+   "inhalt": "1cf9e15078420621b7eb4e36ca396ba67e7a8fab43e3dd0bd34bf7a939fe23f8",
+   "bytes": 3183892,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-27T18:26:52.606Z"
+   "gebaut": "2026-12-28T23:33:06.835Z"
   },
   {
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "b00b3f5a600bab7c80c431deee02816fe28d8cd4c2e5b568e344638b3a107fb5",
-   "bytes": 1753155,
+   "sha256": "26497c8e3c5d8fad005f855f4dd76d1124eda1ba0c075d7dabc9a44a4e0dd33e",
+   "inhalt": "b064a3323272d4cc7c113e4f0857d4f1fb43fbc8f62d82696c6ac017aa9020f9",
+   "bytes": 1792541,
    "datenStand": "23.11.2026",
-   "gebaut": "2026-12-27T22:18:13.194Z"
+   "gebaut": "2026-12-28T23:33:09.200Z"
   },
   {
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "433d739f3b6f6798650a637e2ac8fced6b42e91d240def9b8ca605f76fa67055",
-   "bytes": 1958424,
+   "sha256": "e5dde5c04809570c5e0f2dc698b1f721fae63428a82b5e3cc57ce5b80e9ea005",
+   "inhalt": "ddce03e8dd7233337676358b116a5fb9b281fbf5f9e6ea4cd79513a537086251",
+   "bytes": 1996752,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-28T20:45:01.774Z"
+   "gebaut": "2026-12-28T23:19:22.908Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "95ff5963ccf761ac678688dd7ea5eeec262ef5fdd7a575aa2fbe668153274f25",
-   "bytes": 168688,
+   "sha256": "62d9f7b620f5ea735e30b8562585184ec8eed22d88720aaf503149037851475e",
+   "inhalt": "402c0731fd2f8f7ea6d1a301101cd57f573eea7203d94b33fe77d5c19dc2b229",
+   "bytes": 207851,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-28T15:43:52.405Z"
+   "gebaut": "2026-12-28T23:19:42.376Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "ec1c06da591bd4dacd66a175c4a538f873ab5a40e0cdb35d35873b37421d10c2",
-   "bytes": 171273,
+   "sha256": "af33a30629e08c2bc48c5f3335b4f3b55a404a3330e46df9015b6e8cb9304ebd",
+   "inhalt": "ac2996ffd7444341a9412a40c03b0fa9914bfd3e031a2332ce8e31e9bc6fc2b4",
+   "bytes": 210417,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-28T15:43:57.401Z"
+   "gebaut": "2026-12-28T23:19:51.939Z"
   }
  ]
 }
