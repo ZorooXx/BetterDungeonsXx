@@ -32,19 +32,19 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "fafa4c3f990a95aeaa8f4b91b562a31d10510b75d8ff8c0a93d8ffeff858c257",
+   "sha256": "95ff5963ccf761ac678688dd7ea5eeec262ef5fdd7a575aa2fbe668153274f25",
    "bytes": 168688,
-   "datenStand": "27.12.2026",
-   "gebaut": "2026-12-28T13:44:55.440Z"
+   "datenStand": "28.12.2026",
+   "gebaut": "2026-12-28T15:43:52.405Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "a9a205408c636e2cac66715dfd2c7c4bf8e4746cf5da31c9241ad26e021d121a",
+   "sha256": "ec1c06da591bd4dacd66a175c4a538f873ab5a40e0cdb35d35873b37421d10c2",
    "bytes": 171273,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-28T13:45:00.300Z"
+   "gebaut": "2026-12-28T15:43:57.401Z"
   }
  ]
 }
