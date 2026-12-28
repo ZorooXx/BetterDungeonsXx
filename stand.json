@@ -29,6 +29,15 @@
    "gebaut": "2026-12-27T22:18:13.194Z"
   },
   {
+   "id": "items-f1",
+   "titel": "Floor I · Items",
+   "pfad": "floor1-items/",
+   "sha256": "8489efae66c20ee8308fb20c8f08e7a17c16d9dcd2421b2922b6819b97a1fd83",
+   "bytes": 1958628,
+   "datenStand": "28.12.2026",
+   "gebaut": "2026-12-28T19:48:30.289Z"
+  },
+  {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
