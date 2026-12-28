@@ -32,10 +32,10 @@
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "19dc9509b4bd90fc9d017ac767526222fc5852d76719712101df08ab8ff1bd9e",
-   "bytes": 1959153,
+   "sha256": "433d739f3b6f6798650a637e2ac8fced6b42e91d240def9b8ca605f76fa67055",
+   "bytes": 1958424,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-28T20:29:58.367Z"
+   "gebaut": "2026-12-28T20:45:01.774Z"
   },
   {
    "id": "elemente",
