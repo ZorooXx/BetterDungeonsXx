@@ -55,11 +55,11 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "003e1143a9230f6989825ecfbb4a65037a8c124942b01f20b0dd30e44768e8b6",
-   "inhalt": "0edac37fd8f2ff4a810edfea408580d5a0fc8ba0b7aa808546c9cdf185b67085",
-   "bytes": 208172,
+   "sha256": "17af886911229819217e7ea924be7010b03f52cd21ef032e0522b9a586636c3a",
+   "inhalt": "55e5b93f7443624c0514c674a5eb3bd3dd30ad5555d206b46a418318317dd492",
+   "bytes": 208435,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-29T00:29:39.024Z"
+   "gebaut": "2026-12-29T15:02:15.475Z"
   },
   {
    "id": "faehigkeitsschaden",
