@@ -5,51 +5,51 @@
    "id": "buendel",
    "titel": "Floor II · Bündelsystem",
    "pfad": "buendel/",
-   "sha256": "8710c44018be1d9a37fc77273789889344083205213d2c2078d0d4b587e612ce",
-   "inhalt": "03ed88bf4b5fab4d44e6eeba195a868b83eb0f17f80d064b434596cb9aa2d759",
-   "bytes": 628816,
+   "sha256": "b92d0eb747a2ec0a74cf0f21496507758a78e4bfc677a0f381eaa3eb6ab9d82a",
+   "inhalt": "521e203fb0107660f5bc3dcfc64c2251aa40d116759f845da02625b0521c0962",
+   "bytes": 651661,
    "datenStand": "17.11.2026",
-   "gebaut": "2026-12-28T23:18:52.079Z"
+   "gebaut": "2026-12-29T00:39:18.273Z"
   },
   {
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "7f4b093a775b0b96579fb7b0b0fb0ed51becdc8f72a6f615632f8c73665e8629",
-   "inhalt": "1cf9e15078420621b7eb4e36ca396ba67e7a8fab43e3dd0bd34bf7a939fe23f8",
-   "bytes": 3184213,
+   "sha256": "50abbc9910ebdd5f4392a1280075412bf20a9e9187798544753e71c7f3aadf88",
+   "inhalt": "5f10c3e1d50f79a74b1b7cadb9be701db36c15017f93a8498df99970126f50e1",
+   "bytes": 3248322,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-28T23:33:06.835Z"
+   "gebaut": "2026-12-29T00:39:19.255Z"
   },
   {
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "33b155e9caece67f435eaca568244af6cb3c2f353552f6b6073915aa18fc7b59",
-   "inhalt": "b064a3323272d4cc7c113e4f0857d4f1fb43fbc8f62d82696c6ac017aa9020f9",
-   "bytes": 1792862,
+   "sha256": "5ffa276d432ecf9a5ef4cc78d199069df48d755e2f76e3baf45cd9d0e8c66ad6",
+   "inhalt": "3ab088025d27247e498f2f7e9bbce28affed805b992a8f784443f26de47891cd",
+   "bytes": 1793502,
    "datenStand": "23.11.2026",
-   "gebaut": "2026-12-28T23:33:09.200Z"
+   "gebaut": "2026-12-29T00:39:20.543Z"
   },
   {
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "49a0fcb8e56aeb58f954111ed27c094361511858fb10af4b0fe71514a615b6fd",
-   "inhalt": "7fcf4bdf423de95a2940f54303ff06f8d06f8729cb7bb4c52308bb5aaa9072a3",
-   "bytes": 1998207,
+   "sha256": "5a673fb9004f0d151be62713fd2eefa86d76e1bbc1070c0278eeb9892558d26f",
+   "inhalt": "fe74080d2ff7e74b53d4c4e0c2c33ff63a473553ad320ad9d55355a3dcabfa34",
+   "bytes": 1998602,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-29T00:15:43.234Z"
+   "gebaut": "2026-12-29T00:39:34.194Z"
   },
   {
    "id": "items-f2",
    "titel": "Floor II · Items",
    "pfad": "floor2-items/",
-   "sha256": "9e51c5aaf1e99fc54b997bfd9d58bae12668673595cc20dce4c959799bbe5980",
-   "inhalt": "fc5563b7a659425b99d1308ebdd518c148d57130a52334dbd434e8e5d107b376",
-   "bytes": 3524056,
+   "sha256": "e2107e2e35f720f50736858b63e708f9f26795149e2a483482acd14b57f62a93",
+   "inhalt": "2055d54275e6631c55888a717ee811df1b615330a6e6b9d50feb00ac838441c7",
+   "bytes": 3546675,
    "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T00:29:34.685Z"
+   "gebaut": "2026-12-29T00:39:49.971Z"
   },
   {
    "id": "elemente",

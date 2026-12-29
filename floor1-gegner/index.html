@@ -574,8 +574,12 @@ body.bw-mit .bw-weg a{display:inline-flex;align-items:center;gap:7px;padding:4px
     tip.style.display = 'block'; tip.style.left = Math.min(window.innerWidth - 270, ev.clientX + 14) + 'px'; tip.style.top = (ev.clientY + 16) + 'px'; });
 
   kacheln(); alles();
+  // #beute-<item> filtert das Beute-Verzeichnis auf diesen Gegenstand (Links aus der Item-Datenbank)
+  function zielBeute(k) { var n = null; D.g.forEach(function (g) { Object.keys(g.dr || {}).forEach(function (s) { g.dr[s].e.forEach(function (e) { if (e.u && e.u.split('#item/')[1] === k) { n = n || { n: e.n, s: [] }; n.s[s - 1] = 1; } }); }); }); if (!n) return false;
+    if (dlg.open) dlg.close(); if (!n.s[Z.stufe]) Z.stufe = n.s.indexOf(1); $('#such').value = Z.suche = n.n; alles(); $('#beute').scrollIntoView({ block: 'start' }); return true; }
   // Direktlinks, beim Laden und danach: #g5 öffnet den Steckbrief, bei verdeckten Gegnern nur ihre Karte (nichts wird aufgedeckt). #art-elite zeigt eine Gruppe
   function ziel() {
+    if (/^#beute-./.test(location.hash) && zielBeute(location.hash.slice(7))) return;
     var h = location.hash.slice(1), g = byK[h], art = /^art-([a-z]+)$/.exec(h), knopf = $('#segKat [data-kat="' + (g ? 'alle' : art ? art[1] : '') + '"]');
     if (g && sichtbar(g)) return steckbrief(h); if (!knopf) return;
     if (dlg.open) dlg.close(); $('#such').value = Z.suche = ''; knopf.click(); verzeichnis();
