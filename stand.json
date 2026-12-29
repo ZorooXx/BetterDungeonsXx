@@ -5,9 +5,9 @@
    "id": "buendel",
    "titel": "Floor II · Bündelsystem",
    "pfad": "buendel/",
-   "sha256": "8d0a930b33b066cdd87ef6773e28d5576f9be04ba0f605e95068861c08446188",
+   "sha256": "a6875deb6d7df28b6686b6fae2f67c6540bb870b73eaf43dd34a9899c1b6d2bf",
    "inhalt": "521e203fb0107660f5bc3dcfc64c2251aa40d116759f845da02625b0521c0962",
-   "bytes": 652249,
+   "bytes": 658232,
    "datenStand": "17.11.2026",
    "gebaut": "2026-12-29T00:39:18.273Z"
   },
@@ -15,9 +15,9 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "8d6a641b458af744fae449e9a9bbb80198d0e911da2cba842312c461e80938b6",
+   "sha256": "981a380f88ad4e0ef2a4fe878dc8ee070b73c8454c07dbea0115a3f94487f87a",
    "inhalt": "5f10c3e1d50f79a74b1b7cadb9be701db36c15017f93a8498df99970126f50e1",
-   "bytes": 3248910,
+   "bytes": 3254862,
    "datenStand": "23.12.2026",
    "gebaut": "2026-12-29T00:39:19.255Z"
   },
@@ -25,9 +25,9 @@
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "27cde56727be58f394ce68c7f484b0b5329e70e6af9481e78435fab140bf43d5",
+   "sha256": "ed53e7870e843797166d7cee541244faeade0f61ffc9450d8a2e4835e519d94a",
    "inhalt": "3ab088025d27247e498f2f7e9bbce28affed805b992a8f784443f26de47891cd",
-   "bytes": 1794090,
+   "bytes": 1800045,
    "datenStand": "23.11.2026",
    "gebaut": "2026-12-29T00:39:20.543Z"
   },
@@ -35,29 +35,29 @@
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "4b1cfe5888d1d4b6c316ae335709197787f26da4cecf783081e5cb8f89a06127",
-   "inhalt": "fe74080d2ff7e74b53d4c4e0c2c33ff63a473553ad320ad9d55355a3dcabfa34",
-   "bytes": 1999190,
+   "sha256": "0d3ab15bc5fd82f81e8e45fb1237b4e51d6edb7f00f8b377af4c4f7f5a33a303",
+   "inhalt": "66b13faed589c609d81a0af11699ceeaed80817f20c5e9784d38449df8558fbd",
+   "bytes": 2006584,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-29T00:39:34.194Z"
+   "gebaut": "2026-12-29T15:42:25.902Z"
   },
   {
    "id": "items-f2",
    "titel": "Floor II · Items",
    "pfad": "floor2-items/",
-   "sha256": "27476eada36f31e8ebcd4ca9749b890354814c1350676576a33259e7073f0fb9",
-   "inhalt": "2055d54275e6631c55888a717ee811df1b615330a6e6b9d50feb00ac838441c7",
-   "bytes": 3547263,
+   "sha256": "826a6dc31cc231f05f74899c6a4f9a1996b3bb7fb24fb03dbf6e8ecc48571995",
+   "inhalt": "d67ddd67f1e71372f903675f837bb47c4d730ace86be34ec4908a872db99d805",
+   "bytes": 3554657,
    "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T00:39:49.971Z"
+   "gebaut": "2026-12-29T15:42:43.829Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "0cdd7de1e689ecf4d0d3a3b19ad3eeb54d689ac0802dd8038923298073b641ef",
+   "sha256": "0193eb9522e3843a0e03dcc4b520aa7420572a31ae492a5416e1a658820723e9",
    "inhalt": "55e5b93f7443624c0514c674a5eb3bd3dd30ad5555d206b46a418318317dd492",
-   "bytes": 209023,
+   "bytes": 214977,
    "datenStand": "28.12.2026",
    "gebaut": "2026-12-29T15:02:15.475Z"
   },
@@ -65,9 +65,9 @@
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "e31322604a96521ea5a855f3306d13fe96b6e29dcea39c00a6affcf954a92128",
+   "sha256": "b13a5fb29443b13e57350dc7cb94571f3e5e9c18be861fde2cda29c7a36adef4",
    "inhalt": "3d6ea8e71efccf8b8300115536708188bedef81d4e83568ac48600595943e8eb",
-   "bytes": 211326,
+   "bytes": 217290,
    "datenStand": "08.11.2026",
    "gebaut": "2026-12-29T00:29:43.203Z"
   },
@@ -75,11 +75,11 @@
    "id": "stationen",
    "titel": "Stationen und Rezepte",
    "pfad": "stationen/",
-   "sha256": "32ee0cf54de9243e2cf20278611aceb9275f72531f54549073a9d99f9bf3ce29",
-   "inhalt": "b4606cc34b12653794412e9e722bf28cfd65b403518b23e8e8d65e015951c1a8",
-   "bytes": 1871407,
+   "sha256": "1de0fcb575855a3cb82bab89305fb9b12df3e9e222290bd45ca130ca9b667e6d",
+   "inhalt": "e5f3eae449968b304d7c6cfbfe27e94c49ffbc7e66310413a669cd5d51fd9bc6",
+   "bytes": 1909425,
    "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T15:08:12.049Z"
+   "gebaut": "2026-12-29T15:43:37.214Z"
   }
  ]
 }
