@@ -5,9 +5,9 @@
    "id": "buendel",
    "titel": "Floor II · Bündelsystem",
    "pfad": "buendel/",
-   "sha256": "b92d0eb747a2ec0a74cf0f21496507758a78e4bfc677a0f381eaa3eb6ab9d82a",
+   "sha256": "8d0a930b33b066cdd87ef6773e28d5576f9be04ba0f605e95068861c08446188",
    "inhalt": "521e203fb0107660f5bc3dcfc64c2251aa40d116759f845da02625b0521c0962",
-   "bytes": 651661,
+   "bytes": 652249,
    "datenStand": "17.11.2026",
    "gebaut": "2026-12-29T00:39:18.273Z"
   },
@@ -15,9 +15,9 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "50abbc9910ebdd5f4392a1280075412bf20a9e9187798544753e71c7f3aadf88",
+   "sha256": "8d6a641b458af744fae449e9a9bbb80198d0e911da2cba842312c461e80938b6",
    "inhalt": "5f10c3e1d50f79a74b1b7cadb9be701db36c15017f93a8498df99970126f50e1",
-   "bytes": 3248322,
+   "bytes": 3248910,
    "datenStand": "23.12.2026",
    "gebaut": "2026-12-29T00:39:19.255Z"
   },
@@ -25,9 +25,9 @@
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "5ffa276d432ecf9a5ef4cc78d199069df48d755e2f76e3baf45cd9d0e8c66ad6",
+   "sha256": "27cde56727be58f394ce68c7f484b0b5329e70e6af9481e78435fab140bf43d5",
    "inhalt": "3ab088025d27247e498f2f7e9bbce28affed805b992a8f784443f26de47891cd",
-   "bytes": 1793502,
+   "bytes": 1794090,
    "datenStand": "23.11.2026",
    "gebaut": "2026-12-29T00:39:20.543Z"
   },
@@ -35,9 +35,9 @@
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "5a673fb9004f0d151be62713fd2eefa86d76e1bbc1070c0278eeb9892558d26f",
+   "sha256": "4b1cfe5888d1d4b6c316ae335709197787f26da4cecf783081e5cb8f89a06127",
    "inhalt": "fe74080d2ff7e74b53d4c4e0c2c33ff63a473553ad320ad9d55355a3dcabfa34",
-   "bytes": 1998602,
+   "bytes": 1999190,
    "datenStand": "28.12.2026",
    "gebaut": "2026-12-29T00:39:34.194Z"
   },
@@ -45,9 +45,9 @@
    "id": "items-f2",
    "titel": "Floor II · Items",
    "pfad": "floor2-items/",
-   "sha256": "e2107e2e35f720f50736858b63e708f9f26795149e2a483482acd14b57f62a93",
+   "sha256": "27476eada36f31e8ebcd4ca9749b890354814c1350676576a33259e7073f0fb9",
    "inhalt": "2055d54275e6631c55888a717ee811df1b615330a6e6b9d50feb00ac838441c7",
-   "bytes": 3546675,
+   "bytes": 3547263,
    "datenStand": "29.12.2026",
    "gebaut": "2026-12-29T00:39:49.971Z"
   },
@@ -55,9 +55,9 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "17af886911229819217e7ea924be7010b03f52cd21ef032e0522b9a586636c3a",
+   "sha256": "0cdd7de1e689ecf4d0d3a3b19ad3eeb54d689ac0802dd8038923298073b641ef",
    "inhalt": "55e5b93f7443624c0514c674a5eb3bd3dd30ad5555d206b46a418318317dd492",
-   "bytes": 208435,
+   "bytes": 209023,
    "datenStand": "28.12.2026",
    "gebaut": "2026-12-29T15:02:15.475Z"
   },
@@ -65,11 +65,21 @@
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "0c7d83f9206907bea906db62e415c07ca058f76ca255a8219c74e6c2da12958b",
+   "sha256": "e31322604a96521ea5a855f3306d13fe96b6e29dcea39c00a6affcf954a92128",
    "inhalt": "3d6ea8e71efccf8b8300115536708188bedef81d4e83568ac48600595943e8eb",
-   "bytes": 210738,
+   "bytes": 211326,
    "datenStand": "08.11.2026",
    "gebaut": "2026-12-29T00:29:43.203Z"
+  },
+  {
+   "id": "stationen",
+   "titel": "Stationen und Rezepte",
+   "pfad": "stationen/",
+   "sha256": "32ee0cf54de9243e2cf20278611aceb9275f72531f54549073a9d99f9bf3ce29",
+   "inhalt": "b4606cc34b12653794412e9e722bf28cfd65b403518b23e8e8d65e015951c1a8",
+   "bytes": 1871407,
+   "datenStand": "29.12.2026",
+   "gebaut": "2026-12-29T15:08:12.049Z"
   }
  ]
 }
