@@ -45,31 +45,31 @@
    "id": "items-f2",
    "titel": "Floor II · Items",
    "pfad": "floor2-items/",
-   "sha256": "85946077d106fbfd9cf43ea248a6509721a0b9740b1717ea484a0940481ac6fc",
-   "inhalt": "f9c00213066240c314830855fc7adc43ff42c4a6df26acb2afbf38555e07a4be",
+   "sha256": "9e51c5aaf1e99fc54b997bfd9d58bae12668673595cc20dce4c959799bbe5980",
+   "inhalt": "fc5563b7a659425b99d1308ebdd518c148d57130a52334dbd434e8e5d107b376",
    "bytes": 3524056,
-   "datenStand": "28.12.2026",
-   "gebaut": "2026-12-29T00:15:59.087Z"
+   "datenStand": "29.12.2026",
+   "gebaut": "2026-12-29T00:29:34.685Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "f7c3d8e260142349ccb4a438486cf52dd2f795e1bda0972e33127b00cac59fff",
-   "inhalt": "402c0731fd2f8f7ea6d1a301101cd57f573eea7203d94b33fe77d5c19dc2b229",
+   "sha256": "003e1143a9230f6989825ecfbb4a65037a8c124942b01f20b0dd30e44768e8b6",
+   "inhalt": "0edac37fd8f2ff4a810edfea408580d5a0fc8ba0b7aa808546c9cdf185b67085",
    "bytes": 208172,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-28T23:19:42.376Z"
+   "gebaut": "2026-12-29T00:29:39.024Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "693a1dd96ad26be92aeb8ffe68079d8deb53287aecb0633ee82ded2486e8600d",
-   "inhalt": "ac2996ffd7444341a9412a40c03b0fa9914bfd3e031a2332ce8e31e9bc6fc2b4",
+   "sha256": "0c7d83f9206907bea906db62e415c07ca058f76ca255a8219c74e6c2da12958b",
+   "inhalt": "3d6ea8e71efccf8b8300115536708188bedef81d4e83568ac48600595943e8eb",
    "bytes": 210738,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-28T23:19:51.939Z"
+   "gebaut": "2026-12-29T00:29:43.203Z"
   }
  ]
 }
