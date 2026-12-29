@@ -5,9 +5,9 @@
    "id": "buendel",
    "titel": "Floor II · Bündelsystem",
    "pfad": "buendel/",
-   "sha256": "941ad43864ea5d5a3ecfbc981c2db25a1dd85ddce486de662393cd36c2d20b92",
+   "sha256": "8710c44018be1d9a37fc77273789889344083205213d2c2078d0d4b587e612ce",
    "inhalt": "03ed88bf4b5fab4d44e6eeba195a868b83eb0f17f80d064b434596cb9aa2d759",
-   "bytes": 628495,
+   "bytes": 628816,
    "datenStand": "17.11.2026",
    "gebaut": "2026-12-28T23:18:52.079Z"
   },
@@ -15,9 +15,9 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "63460a3920c80ce06fd17f1d8f0583e931cb000da53b58a93944a8b4dc7f922b",
+   "sha256": "7f4b093a775b0b96579fb7b0b0fb0ed51becdc8f72a6f615632f8c73665e8629",
    "inhalt": "1cf9e15078420621b7eb4e36ca396ba67e7a8fab43e3dd0bd34bf7a939fe23f8",
-   "bytes": 3183892,
+   "bytes": 3184213,
    "datenStand": "23.12.2026",
    "gebaut": "2026-12-28T23:33:06.835Z"
   },
@@ -25,9 +25,9 @@
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "26497c8e3c5d8fad005f855f4dd76d1124eda1ba0c075d7dabc9a44a4e0dd33e",
+   "sha256": "33b155e9caece67f435eaca568244af6cb3c2f353552f6b6073915aa18fc7b59",
    "inhalt": "b064a3323272d4cc7c113e4f0857d4f1fb43fbc8f62d82696c6ac017aa9020f9",
-   "bytes": 1792541,
+   "bytes": 1792862,
    "datenStand": "23.11.2026",
    "gebaut": "2026-12-28T23:33:09.200Z"
   },
@@ -35,19 +35,29 @@
    "id": "items-f1",
    "titel": "Floor I · Items",
    "pfad": "floor1-items/",
-   "sha256": "e5dde5c04809570c5e0f2dc698b1f721fae63428a82b5e3cc57ce5b80e9ea005",
-   "inhalt": "ddce03e8dd7233337676358b116a5fb9b281fbf5f9e6ea4cd79513a537086251",
-   "bytes": 1996752,
+   "sha256": "49a0fcb8e56aeb58f954111ed27c094361511858fb10af4b0fe71514a615b6fd",
+   "inhalt": "7fcf4bdf423de95a2940f54303ff06f8d06f8729cb7bb4c52308bb5aaa9072a3",
+   "bytes": 1998207,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-28T23:19:22.908Z"
+   "gebaut": "2026-12-29T00:15:43.234Z"
+  },
+  {
+   "id": "items-f2",
+   "titel": "Floor II · Items",
+   "pfad": "floor2-items/",
+   "sha256": "85946077d106fbfd9cf43ea248a6509721a0b9740b1717ea484a0940481ac6fc",
+   "inhalt": "f9c00213066240c314830855fc7adc43ff42c4a6df26acb2afbf38555e07a4be",
+   "bytes": 3524056,
+   "datenStand": "28.12.2026",
+   "gebaut": "2026-12-29T00:15:59.087Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "62d9f7b620f5ea735e30b8562585184ec8eed22d88720aaf503149037851475e",
+   "sha256": "f7c3d8e260142349ccb4a438486cf52dd2f795e1bda0972e33127b00cac59fff",
    "inhalt": "402c0731fd2f8f7ea6d1a301101cd57f573eea7203d94b33fe77d5c19dc2b229",
-   "bytes": 207851,
+   "bytes": 208172,
    "datenStand": "28.12.2026",
    "gebaut": "2026-12-28T23:19:42.376Z"
   },
@@ -55,9 +65,9 @@
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "af33a30629e08c2bc48c5f3335b4f3b55a404a3330e46df9015b6e8cb9304ebd",
+   "sha256": "693a1dd96ad26be92aeb8ffe68079d8deb53287aecb0633ee82ded2486e8600d",
    "inhalt": "ac2996ffd7444341a9412a40c03b0fa9914bfd3e031a2332ce8e31e9bc6fc2b4",
-   "bytes": 210417,
+   "bytes": 210738,
    "datenStand": "08.11.2026",
    "gebaut": "2026-12-28T23:19:51.939Z"
   }
