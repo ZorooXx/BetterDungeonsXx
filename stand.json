@@ -15,11 +15,11 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "09d742391eee3385d80bb29ee07f4e875dae5dd9bc8ebac5ee9256f89af198d2",
-   "inhalt": "06a5bd7ebe3dc81a9bb7eb7473ecb4ccaf45a1e3e1e763ef787c8cb16e5e8121",
-   "bytes": 3256097,
+   "sha256": "2f67e0707e6e99a658b1296690408949683989a573c3a23c5fa20857236b9d8f",
+   "inhalt": "96c3a719f54686e6614d38027eb2c9c2b51da5b7d5114e61809d38273fa9979c",
+   "bytes": 3256263,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-30T04:36:51.119Z"
+   "gebaut": "2026-12-30T10:31:06.534Z"
   },
   {
    "id": "gegner-f1",
@@ -55,11 +55,11 @@
    "id": "upgrades",
    "titel": "Floor II · Upgrades",
    "pfad": "floor2-upgrades/",
-   "sha256": "10f60a4379564a9fb131d1229c4e645502ee4d845996c4746f36c9a985d058f3",
-   "inhalt": "5e7591e2779cbd4123add4190b4f60aa9bb63180f04e8cd3e58c31f9d81232c5",
+   "sha256": "e5388da5b61e2daa5e1b2769fd64ef4538969b54f63bdd862cd6be1ffd057118",
+   "inhalt": "fc5d240b0928f64c235c981a9edb2d568544e19155aff66f197671ab8b9b9c0a",
    "bytes": 1697320,
-   "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T17:01:16.807Z"
+   "datenStand": "30.12.2026",
+   "gebaut": "2026-12-30T10:32:22.167Z"
   },
   {
    "id": "elemente",
@@ -85,11 +85,11 @@
    "id": "stationen",
    "titel": "Stationen und Rezepte",
    "pfad": "stationen/",
-   "sha256": "746d163700bcbd969aa7620e668aa35c5f6ccdebc402a5e2b125285547c2301d",
-   "inhalt": "4a2b9f572dabf2e40b940e8a52ca9b37937359a4a8e569d1b8b550099092973e",
+   "sha256": "f54e536862b15c4d58a024b0dada3de936ba287dfd7c55d65093966dc2baaa90",
+   "inhalt": "9550892a44786106ff7a1e89a1982bcaab8e797f4427a6e153bfa88c090a41b5",
    "bytes": 1911474,
-   "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T17:02:09.650Z"
+   "datenStand": "30.12.2026",
+   "gebaut": "2026-12-30T10:33:16.616Z"
   }
  ]
 }
