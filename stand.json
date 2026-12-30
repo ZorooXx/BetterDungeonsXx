@@ -75,11 +75,11 @@
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "d5ff2c5d4b550436783b6cd6e4025f4efafcc4704b13a8da51c8f3c7e1d0a9be",
-   "inhalt": "87875a00cbb0ce1582c5deb0b4cf55490fe6802fe6621eda5b4a5a84c152f755",
-   "bytes": 217575,
+   "sha256": "9b4cb713c47c955b52d36cacef5d1b60e2b8eaf92f6990d63482780c9fe7752a",
+   "inhalt": "2590732caea0f3bf2b070c18dac2da1c4753ae254396288f6a82ada72232ab23",
+   "bytes": 217551,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-30T03:03:02.534Z"
+   "gebaut": "2026-12-30T23:10:28.490Z"
   },
   {
    "id": "stationen",
