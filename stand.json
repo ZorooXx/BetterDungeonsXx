@@ -15,11 +15,11 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "e9838a55e875c5ed6971e9470c33472770cf252a728a31dfa15dce4e4d3def4f",
-   "inhalt": "9bd407e94731bfc8d47d0fd6c0422cdfa9b3eca9794b85be859ed49bba89bb7f",
-   "bytes": 3252824,
+   "sha256": "fb20d01c0701f82a35a3660cd7bc42e140f1f9baf497e79f854681ea15eab40a",
+   "inhalt": "d51a384e3f77f09cf803ab1b8dfbd363796bfa6726f3b710f37829760e0381b6",
+   "bytes": 3252820,
    "datenStand": "31.12.2026",
-   "gebaut": "2026-12-31T19:25:19.573Z"
+   "gebaut": "2026-12-31T21:01:21.273Z"
   },
   {
    "id": "gegner-f1",
