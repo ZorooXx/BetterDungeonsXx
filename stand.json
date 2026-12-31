@@ -15,21 +15,21 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "2f67e0707e6e99a658b1296690408949683989a573c3a23c5fa20857236b9d8f",
-   "inhalt": "96c3a719f54686e6614d38027eb2c9c2b51da5b7d5114e61809d38273fa9979c",
-   "bytes": 3256263,
+   "sha256": "7e69d181451f703f0f45a1436f69b3c9e545839916f3503e5079e329d1035957",
+   "inhalt": "2fe42c8a8c4308b7bc0234401f8e4f2fc94ff7b5e2b606c4d925bf86b1e4c9f6",
+   "bytes": 3252826,
    "datenStand": "23.12.2026",
-   "gebaut": "2026-12-30T10:31:06.534Z"
+   "gebaut": "2026-12-31T15:39:10.323Z"
   },
   {
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "5a61ea8c66f84b1dd631f27775f401b666cbff810df50c40f64a271a7034e3bd",
-   "inhalt": "3ab088025d27247e498f2f7e9bbce28affed805b992a8f784443f26de47891cd",
-   "bytes": 1800330,
-   "datenStand": "23.11.2026",
-   "gebaut": "2026-12-29T00:39:20.543Z"
+   "sha256": "ca658522b3cea66fab83d95b0eaccfc89ceb18cb2cd671cd50eb28efb872e65f",
+   "inhalt": "ac2554692aa8006e4d0017cd44cddf6de8d2344e2e2f863eb1b6528c87b9df6a",
+   "bytes": 1797273,
+   "datenStand": "31.12.2026",
+   "gebaut": "2026-12-31T15:39:11.747Z"
   },
   {
    "id": "items-f1",
@@ -65,31 +65,31 @@
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "a08d8be50b1b6985ac1c4e388ff6f661384dc30ccf77db3ae8881144e24307af",
-   "inhalt": "2342d3f765966a64f451c3b5c4cb4497e22baa21c5580fd5794b74bfe65c1619",
-   "bytes": 215262,
+   "sha256": "388d525de8a083df9def4e61482c199c844cedfd876245816062b4877409dbfe",
+   "inhalt": "ee97380734abc25a27ce939a1f3a17e7d762d60022b650547797d9da3f525974",
+   "bytes": 214470,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-31T03:02:58.172Z"
+   "gebaut": "2026-12-31T15:40:31.398Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "426d825b80e446faa31445597b53bf92b9da7bec9baec8e3500a394b51023db9",
-   "inhalt": "3e4014a97968785a7e9a94e9f46b43f4233874a12d8286909ad4e5d93904fb41",
-   "bytes": 217575,
+   "sha256": "1e5295399e5ea6a8a7fcf1345a312f700436edc30beeb2dcca6ee32445fdc44f",
+   "inhalt": "b27d417b8629231bb60fad7695d2f06a32ed29b07781fbd8594ac85ffe1d2144",
+   "bytes": 216783,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-31T03:03:06.810Z"
+   "gebaut": "2026-12-31T15:40:37.505Z"
   },
   {
    "id": "stationen",
    "titel": "Stationen und Rezepte",
    "pfad": "stationen/",
-   "sha256": "0f7cbc2030d4d68ad4aea3157803707338853b9f4295b567c5d98d4d09a508ee",
-   "inhalt": "1831a6ddd46a6f2b60a7f4d02e65602e7bcf58ed7057bcf9880a1297cb61c6dc",
-   "bytes": 1911474,
+   "sha256": "6374e7281fdb5740680f87fbf4e520fc53385859f600854523936554fec682ac",
+   "inhalt": "852e3052b914b6ccf6f827baf0362dec531be1bb0076aa80a7c0054fb2163d71",
+   "bytes": 1910682,
    "datenStand": "31.12.2026",
-   "gebaut": "2026-12-31T03:03:36.798Z"
+   "gebaut": "2026-12-31T15:41:22.487Z"
   }
  ]
 }
