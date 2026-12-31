@@ -55,41 +55,41 @@
    "id": "upgrades",
    "titel": "Floor II · Upgrades",
    "pfad": "floor2-upgrades/",
-   "sha256": "e5388da5b61e2daa5e1b2769fd64ef4538969b54f63bdd862cd6be1ffd057118",
-   "inhalt": "fc5d240b0928f64c235c981a9edb2d568544e19155aff66f197671ab8b9b9c0a",
+   "sha256": "a3a994748f1d982cc8606869c2b31923760a5921b471bb083b148d694512eb18",
+   "inhalt": "a6fbea08234d006b392a4bed69462904f3d534a3a484cdb7bc0eb1ae2a34aa7d",
    "bytes": 1697320,
-   "datenStand": "30.12.2026",
-   "gebaut": "2026-12-30T10:32:22.167Z"
+   "datenStand": "31.12.2026",
+   "gebaut": "2026-12-31T03:02:38.184Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "b10be2b54b2067815b9d505f07d70f15a35b498a11b15cf15c2b0160269e58b0",
-   "inhalt": "3b8c03e67ac0f23b74a4bfc265012063c1fdf02abb709a243c804940f01860bb",
+   "sha256": "a08d8be50b1b6985ac1c4e388ff6f661384dc30ccf77db3ae8881144e24307af",
+   "inhalt": "2342d3f765966a64f451c3b5c4cb4497e22baa21c5580fd5794b74bfe65c1619",
    "bytes": 215262,
    "datenStand": "28.12.2026",
-   "gebaut": "2026-12-30T03:02:57.686Z"
+   "gebaut": "2026-12-31T03:02:58.172Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "9b4cb713c47c955b52d36cacef5d1b60e2b8eaf92f6990d63482780c9fe7752a",
-   "inhalt": "2590732caea0f3bf2b070c18dac2da1c4753ae254396288f6a82ada72232ab23",
-   "bytes": 217551,
+   "sha256": "426d825b80e446faa31445597b53bf92b9da7bec9baec8e3500a394b51023db9",
+   "inhalt": "3e4014a97968785a7e9a94e9f46b43f4233874a12d8286909ad4e5d93904fb41",
+   "bytes": 217575,
    "datenStand": "08.11.2026",
-   "gebaut": "2026-12-30T23:10:28.490Z"
+   "gebaut": "2026-12-31T03:03:06.810Z"
   },
   {
    "id": "stationen",
    "titel": "Stationen und Rezepte",
    "pfad": "stationen/",
-   "sha256": "f54e536862b15c4d58a024b0dada3de936ba287dfd7c55d65093966dc2baaa90",
-   "inhalt": "9550892a44786106ff7a1e89a1982bcaab8e797f4427a6e153bfa88c090a41b5",
+   "sha256": "0f7cbc2030d4d68ad4aea3157803707338853b9f4295b567c5d98d4d09a508ee",
+   "inhalt": "1831a6ddd46a6f2b60a7f4d02e65602e7bcf58ed7057bcf9880a1297cb61c6dc",
    "bytes": 1911474,
-   "datenStand": "30.12.2026",
-   "gebaut": "2026-12-30T10:33:16.616Z"
+   "datenStand": "31.12.2026",
+   "gebaut": "2026-12-31T03:03:36.798Z"
   }
  ]
 }
