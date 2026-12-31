@@ -15,21 +15,21 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "7e69d181451f703f0f45a1436f69b3c9e545839916f3503e5079e329d1035957",
-   "inhalt": "2fe42c8a8c4308b7bc0234401f8e4f2fc94ff7b5e2b606c4d925bf86b1e4c9f6",
-   "bytes": 3252826,
-   "datenStand": "23.12.2026",
-   "gebaut": "2026-12-31T15:39:10.323Z"
+   "sha256": "e9838a55e875c5ed6971e9470c33472770cf252a728a31dfa15dce4e4d3def4f",
+   "inhalt": "9bd407e94731bfc8d47d0fd6c0422cdfa9b3eca9794b85be859ed49bba89bb7f",
+   "bytes": 3252824,
+   "datenStand": "31.12.2026",
+   "gebaut": "2026-12-31T19:25:19.573Z"
   },
   {
    "id": "gegner-f1",
    "titel": "Floor I · Gegner",
    "pfad": "floor1-gegner/",
-   "sha256": "ca658522b3cea66fab83d95b0eaccfc89ceb18cb2cd671cd50eb28efb872e65f",
-   "inhalt": "ac2554692aa8006e4d0017cd44cddf6de8d2344e2e2f863eb1b6528c87b9df6a",
-   "bytes": 1797273,
+   "sha256": "d04276dce28315cd544bebf5ad1f010749e43120f4776647f652e38a9c11f175",
+   "inhalt": "67744cd23d2f97216b936d02331f3fa1fdf13ca23772de5be3d2d40945ddff32",
+   "bytes": 1797268,
    "datenStand": "31.12.2026",
-   "gebaut": "2026-12-31T15:39:11.747Z"
+   "gebaut": "2026-12-31T19:25:20.707Z"
   },
   {
    "id": "items-f1",
