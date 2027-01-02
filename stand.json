@@ -15,11 +15,11 @@
    "id": "gegner",
    "titel": "Floor II · Gegner",
    "pfad": "gegner/",
-   "sha256": "1c3be783ca64a84671339401059b6d8f6ab28d6d9cbbb60a2ac476d015f6c7e9",
-   "inhalt": "b6ea5fa49a313228e5a2200a773d9dada55833d570906a5119ebc4676ca02d48",
+   "sha256": "bc88d15824d0a58a42e6b0102b9acd48044652bd2a12368229b47350efc042d1",
+   "inhalt": "6940b47539dba3bc9b127ec7c8dda27248d7d3437387496e6c25132b537f17bc",
    "bytes": 3252865,
    "datenStand": "31.12.2026",
-   "gebaut": "2027-01-01T08:41:28.985Z"
+   "gebaut": "2027-01-02T08:07:24.645Z"
   },
   {
    "id": "gegner-f1",
@@ -45,41 +45,41 @@
    "id": "items-f2",
    "titel": "Floor II · Items",
    "pfad": "floor2-items/",
-   "sha256": "0dea8a06479d6c896188d0da003c28c51b81452bec4297a0165370a900f2dc42",
-   "inhalt": "6155d74f9942d71a8db14cc6bf82f3547ab76d435b46845ce97d4902ff197319",
-   "bytes": 3556777,
+   "sha256": "e1cc5007c9bc28dfd064a53d1b0b3da20c11fdc4978a917604b115a0bafc46cf",
+   "inhalt": "cb91fe5882fae5d23315bde386d8a8260e0c7033f5122cd2e8ab0151ca1e9df6",
+   "bytes": 3556815,
    "datenStand": "29.12.2026",
-   "gebaut": "2026-12-29T17:00:35.295Z"
+   "gebaut": "2027-01-02T08:07:56.693Z"
   },
   {
    "id": "upgrades",
    "titel": "Floor II · Upgrades",
    "pfad": "floor2-upgrades/",
-   "sha256": "a3a994748f1d982cc8606869c2b31923760a5921b471bb083b148d694512eb18",
-   "inhalt": "a6fbea08234d006b392a4bed69462904f3d534a3a484cdb7bc0eb1ae2a34aa7d",
-   "bytes": 1697320,
+   "sha256": "034ee85a316dadee2f9fdbcd563ad736798e4cf245e751758558fabb65301d3c",
+   "inhalt": "f25826393859ccb0dac3f55a532e58801c7806554c3318479776282fa6621761",
+   "bytes": 1697444,
    "datenStand": "31.12.2026",
-   "gebaut": "2026-12-31T03:02:38.184Z"
+   "gebaut": "2027-01-02T08:08:24.920Z"
   },
   {
    "id": "elemente",
    "titel": "Elemente-System",
    "pfad": "elemente/",
-   "sha256": "e576be3a010cc72b0434a9cd281139e9f3f04f3d5b3406c75df13cc2b0e49b0b",
-   "inhalt": "8985abb6f6ca62816d1211997a7cdf90f9e7aef8b5eef326725e0d6aa5a90866",
+   "sha256": "3ff8c3d06fa96df9dfecf2e7f193bbbec7d4c40b8863f3fc56519039ed7bcad8",
+   "inhalt": "a3aba0ded3ef5e190a323297e14eb4298e82032b9d51b50472121e68ce6555ad",
    "bytes": 214470,
    "datenStand": "28.12.2026",
-   "gebaut": "2027-01-01T08:02:31.531Z"
+   "gebaut": "2027-01-02T08:08:31.609Z"
   },
   {
    "id": "faehigkeitsschaden",
    "titel": "Fähigkeitsschaden",
    "pfad": "faehigkeitsschaden/",
-   "sha256": "11969bf3252dada0b64a4d86b0e7ee8a21213c0bc368908a3bde30768f85ffb6",
-   "inhalt": "e4eef622b2f4728234445569bb5a7eace3f84aaab9ae362f4ba7b8497f0fec8c",
+   "sha256": "789384837ac26be886412b722610e391b82522dc35e89312d981c01ccd3596e1",
+   "inhalt": "762d0e96c2eb26d4ba3381eec3916423afccebf402d6898f9e3dd1a2c75949c6",
    "bytes": 216783,
    "datenStand": "08.11.2026",
-   "gebaut": "2027-01-01T08:02:35.856Z"
+   "gebaut": "2027-01-02T08:08:37.042Z"
   },
   {
    "id": "stationen",
